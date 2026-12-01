@@ -1,3 +1,0 @@
-# Project Tracker
-
-Loading projects…
